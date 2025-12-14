@@ -1,0 +1,39 @@
+body {
+  text-align: center;
+  font-family: sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+canvas {
+  background: #222;
+  border: 2px solid #555;
+  margin-top: 10px;
+}
+
+/* Failure message */
+#message {
+  position: absolute;
+  top: 60px;
+  width: 100%;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+#message.show {
+  opacity: 1;
+}
+
+/* Screen shake */
+.shake {
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(-5px, 0); }
+  50% { transform: translate(5px, 0); }
+  75% { transform: translate(-5px, 0); }
+  100% { transform: translate(0); }
+}
